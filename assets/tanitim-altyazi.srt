@@ -1,0 +1,89 @@
+﻿1
+00:00:00,350 --> 00:00:05,272
+Shopify'dan satış yapan bir tekstil firmasında,
+birkaç kişi aynı listeden sipariş paketliyordu.
+
+2
+00:00:05,772 --> 00:00:10,062
+Kimin hangi siparişi aldığı görünmediği
+için, iki kişi aynı siparişi hazırlayabilirdi.
+
+3
+00:00:10,562 --> 00:00:13,619
+Firma, kimin kaç sipariş hazırladığını da görmek istiyordu.
+
+4
+00:00:14,119 --> 00:00:17,539
+Bunun için V-Kasa adında, barkodlu bir paketleme programı yazdım.
+
+5
+00:00:18,039 --> 00:00:23,220
+Ellerinde boşta duran bir bilgisayara birkaç monitör
+bağlattım, her ekranı ayrı bir istasyon yaptım.
+
+6
+00:00:23,720 --> 00:00:28,021
+Her istasyonun kendi barkod okuyucusu var,
+okutulan ürün yalnızca o ekrana düşüyor.
+
+7
+00:00:28,521 --> 00:00:32,200
+Marketteki yan yana kasalar gibi, ama hepsi tek bilgisayarda çalışıyor.
+
+8
+00:00:32,700 --> 00:00:36,741
+Siparişler, yine benim yazdığım
+Shopify_System'den yerel ağ üzerinden geliyor.
+
+9
+00:00:37,241 --> 00:00:41,629
+Bir istasyon siparişi alınca, o sipariş diğer
+ekranlarda istasyonun rengine boyanıyor.
+
+10
+00:00:42,129 --> 00:00:46,170
+Program, okutulan siparişin başka bir
+istasyonda açık olup olmadığına bakıyor.
+
+11
+00:00:46,670 --> 00:00:47,759
+Açıksa uyarı veriyor.
+
+12
+00:00:47,959 --> 00:00:51,637
+Sipariş, onu alan istasyon başka siparişe geçene kadar kilitli kalıyor.
+
+13
+00:00:52,137 --> 00:00:54,521
+Siparişi alan kişi ürünleri tek tek okutuyor.
+
+14
+00:00:55,021 --> 00:00:57,301
+Yanlış ürün okutulursa ekran hemen uyarıyor.
+
+15
+00:00:57,801 --> 00:01:00,391
+Bütün ürünler doğrulanmadan sipariş tamamlanmıyor.
+
+16
+00:01:00,891 --> 00:01:05,606
+Personel kendi barkodunu okutup giriş yapıyor,
+hazırladığı siparişler onun adına yazılıyor.
+
+17
+00:01:06,106 --> 00:01:10,251
+Artık birkaç kişi aynı anda paket
+hazırlarken, aynı sipariş iki kişiye düşmüyor.
+
+18
+00:01:10,751 --> 00:01:13,532
+Firma da çalışanlarının performansını takip edebiliyor.
+
+19
+00:01:14,032 --> 00:01:17,503
+Projeyi tek başıma geliştirdim, 60'tan fazla otomatik testi var.
+
+20
+00:01:18,003 --> 00:01:21,734
+Başka sorunları nasıl çözdüğümü GitHub'daki projelerimde görebilirsiniz.
+
