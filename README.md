@@ -6,9 +6,9 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Test](https://img.shields.io/badge/otomatik_test-60%2B-2ea44f)
 
-[![V-Kasa tanıtım filminin kapağı](assets/kapak.png)](assets/tanitim.mp4)
+https://github.com/user-attachments/assets/11685015-ee03-40ea-93dc-ebd26d5fd9e0
 
-▶ [Tanıtım filmini izle](assets/tanitim.mp4) (1 dk 24 sn, sesli) · [altyazı](assets/tanitim-altyazi.srt)
+Tanıtım filmi: 1 dk 24 sn, sesli · [filmi indir](assets/tanitim.mp4?raw=true) · [altyazı](assets/tanitim-altyazi.srt)
 
 **Durum:** Firmanın paketleme bölümünde kullanıldı. Kaynak kodu kapalı, bu sayfa projeyi anlatıyor.
 
